@@ -6,20 +6,20 @@ require_relative "lib/odigos_registry_download_strategy"
 class Odigos < Formula
   desc "Odigos CLI Utility"
   homepage "https://odigos.io"
-  version "1.40.0-rc1"
+  version "1.41.0-pre2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:fdb1dd58cbf0d41b8dab846b6c0c4583bc016b16bda248c2b15001e29e65def2", using: OdigosRegistryDownloadStrategy
-      sha256 "fdb1dd58cbf0d41b8dab846b6c0c4583bc016b16bda248c2b15001e29e65def2"
+      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:9986ba55eb8e0f5ac89dfac34312e769960370f05c26808c98ba31543ec1f544", using: OdigosRegistryDownloadStrategy
+      sha256 "9986ba55eb8e0f5ac89dfac34312e769960370f05c26808c98ba31543ec1f544"
 
       define_method(:install) do
         bin.install "odigos"
       end
     end
     if Hardware::CPU.arm?
-      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:de55eed617e46c6a4477401b5b9bbc5c0b130cf5ee269cdd68020ad4c3df5c1c", using: OdigosRegistryDownloadStrategy
-      sha256 "de55eed617e46c6a4477401b5b9bbc5c0b130cf5ee269cdd68020ad4c3df5c1c"
+      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:c8d7ab37c3fa2b76c0b9a4e1a4776cef5a2868eebc7bfc4fdccfaabb5c2ac8e2", using: OdigosRegistryDownloadStrategy
+      sha256 "c8d7ab37c3fa2b76c0b9a4e1a4776cef5a2868eebc7bfc4fdccfaabb5c2ac8e2"
 
       define_method(:install) do
         bin.install "odigos"
@@ -29,15 +29,15 @@ class Odigos < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:b5e2d45b8313dca9e8a3bbccbd22b6427abe3af57b5e7a01dbfa4d11ad644119", using: OdigosRegistryDownloadStrategy
-      sha256 "b5e2d45b8313dca9e8a3bbccbd22b6427abe3af57b5e7a01dbfa4d11ad644119"
+      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:6de3fa55d198f7a72ba662fb00dfde4d3d9efd85dc7ff9038a0abfcd365042cc", using: OdigosRegistryDownloadStrategy
+      sha256 "6de3fa55d198f7a72ba662fb00dfde4d3d9efd85dc7ff9038a0abfcd365042cc"
       define_method(:install) do
         bin.install "odigos"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:4ed033d62bbc859dd6d824d2fe5c3819ff9e1a5f5a22ac03ba1ce9e3fdbacf2b", using: OdigosRegistryDownloadStrategy
-      sha256 "4ed033d62bbc859dd6d824d2fe5c3819ff9e1a5f5a22ac03ba1ce9e3fdbacf2b"
+      url "https://registry.odigos.io/v2/odigos-cli-artifacts/blobs/sha256:d2a0c02a6ccc2d6d67048fea83108c4a0882700b90ca916aa6690af4ee56cd2e", using: OdigosRegistryDownloadStrategy
+      sha256 "d2a0c02a6ccc2d6d67048fea83108c4a0882700b90ca916aa6690af4ee56cd2e"
       define_method(:install) do
         bin.install "odigos"
       end
